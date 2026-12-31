@@ -23,7 +23,10 @@ I run [LanovaCrypto](https://lanovacrypto.com), a cryptocurrency intelligence si
 
 ## Links
 
-- Developer docs and install notes: [lanovacrypto.com/developers/](https://lanovacrypto.com/developers/)
+- Scanner400 (live 400-coin scan): [lanovacrypto.com/scanner/](https://lanovacrypto.com/scanner/?utm_source=github&utm_medium=profile&utm_campaign=profile_scanner)
+- Lanova Expert (AI trading research): [lanovacrypto.com/ai-trading/](https://lanovacrypto.com/ai-trading/?utm_source=github&utm_medium=profile&utm_campaign=profile_ai_trading)
+- Free crypto API: [lanovacrypto.com/free-crypto-api/](https://lanovacrypto.com/free-crypto-api/?utm_source=github&utm_medium=profile&utm_campaign=profile_free_api)
+- Developer docs and install notes: [lanovacrypto.com/developers/](https://lanovacrypto.com/developers/?utm_source=github&utm_medium=profile&utm_campaign=profile_developers)
 - MCP server repository: [github.com/paulgeller39-cell/lanova-mcp-server](https://github.com/paulgeller39-cell/lanova-mcp-server)
 - Site: [lanovacrypto.com](https://lanovacrypto.com)
 
